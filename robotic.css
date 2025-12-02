@@ -1,0 +1,40 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main {
+    width: 100%;
+    height: 100vh;
+    padding: 20px;
+    background-image: url(plant-growing-from-soil.jpg);
+    background-size: cover;
+    position: relative;
+}
+
+.main h1{
+    font-size: 200px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    letter-spacing: 20px;
+    -webkit-text-fill-color: transparent;
+    -webkit-text-stroke-width: 5px;
+    -webkit-text-stroke-color: black;
+}
+
+.main p{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.icon{
+    position: absolute; 
+    right: 60px;
+    top: 50px;
+}
+
+.icon_ciucle{
+    position: absolute; 
+    right: 60px;
+    top: 50px;
+
+}
